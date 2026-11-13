@@ -5,7 +5,7 @@ tags: []
 created: 2026-10-11
 status: active
 area: public
-publish: false
+publish: true
 ---
 
 開發工具與環境設定筆記。

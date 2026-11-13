@@ -39,4 +39,8 @@ pin: true
 - [[b1-approval-template-audit|SAP B1 核准範本盤點：用 SQL 查出每個核准階段由誰負責]]
 - [[b1-license-management|SAP B1 授權管理：識別碼查詢、更新流程與故障排除]]
 
+### 工具
+
+- [[outlook-inbox-by-action|Outlook 信件整理：用色彩類別、搜尋資料夾和 VBA 巨集清空收件匣]]
+
 舊文章正在逐篇重新審閱，確認過的會陸續放回來。
