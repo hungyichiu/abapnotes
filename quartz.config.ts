@@ -14,7 +14,8 @@ const config: QuartzConfig = {
     enableSPA: true,
     enablePopovers: true,
     analytics: {
-      provider: "plausible",
+      provider: "goatcounter",
+      websiteId: "hungyichiu",
     },
     locale: "zh-TW",
     baseUrl: "hungyichiu.github.io/abapnotes",
