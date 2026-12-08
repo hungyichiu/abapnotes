@@ -1,4 +1,5 @@
 @use "./base.scss";
+@use "./variables.scss" as *;
 
 // 面板色（程式碼區塊、行內 code）：Quartz 的 theme 沒有這一格，自己補
 :root {
@@ -250,5 +251,35 @@ input:focus-visible {
   .tags .tag-link,
   .breadcrumb-element a {
     color: var(--tertiary);
+  }
+}
+
+// ---------------------------------------------------------------
+// 手機版：長英文字（TransactionNotification、control_parameters）在標題裡要能斷行，
+// 不然大標題會被切掉
+// ---------------------------------------------------------------
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: anywhere;
+}
+
+// ---------------------------------------------------------------
+// 手機版：側邊目錄收起時整個藏起來。
+// 展開的資料夾（.folder-outer.open）會把 visibility 設回 visible，
+// 收起的目錄只往左推了 100vw，長標題的行尾字會露在畫面左邊緣。
+// 目錄面板從頁面左邊距開始算 100vw 寬，右側約 1rem 落在畫面外，
+// 展開時長標題會被切掉，所以右邊多留 2rem
+// ---------------------------------------------------------------
+@media all and ($mobile) {
+  .explorer.collapsed .explorer-content .folder-outer.open {
+    visibility: hidden;
+  }
+
+  .explorer .explorer-content {
+    padding-right: 2rem;
   }
 }
