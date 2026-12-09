@@ -26,7 +26,11 @@ source:
 
 SAP Business One 可以在使用者新增、修改或刪除資料的瞬間，用 SQL Stored Procedure（預存程序，簡稱 SP）驗證業務規則，不符合就擋下來。
 
-這不需要 Add-on，也不需要改 B1 原始碼。SAP 預留了一個內建預存程序 `SBO_SP_TransactionNotification`，每一筆交易存檔時都會被呼叫。顧問寫自己的客製 SP，在 `SBO_SP_TransactionNotification` 裡呼叫它，就能在 B1 的標準流程中插入業務規則驗證。
+這不需要 Add-on，也不需要改 B1 原始碼。
+
+SAP 預留了一個內建預存程序 `SBO_SP_TransactionNotification`，每一筆交易存檔時都會被呼叫。
+
+顧問寫自己的客製 SP，在 `SBO_SP_TransactionNotification` 裡呼叫它，就能在 B1 的標準流程中插入業務規則驗證。
 
 本文說明這個機制的運作原理、撰寫規範、常見的實際案例，以及怎麼讓 B1 查詢直接呼叫 SP。
 
@@ -356,7 +360,9 @@ SQL Server 2016 SP1 以後也可以直接寫 `CREATE OR ALTER PROCEDURE`，不�
 ## 常見問題
 
 **SAP B1 怎麼在存檔時擋下不合規的資料？**
-在 SQL Server 寫一支客製 SP 檢查規則，再到 `SBO_SP_TransactionNotification` 的 `ADD YOUR CODE HERE` 段落用 `EXEC` 呼叫它。規則不通過就把 `@error` 設成非 0、`@error_message` 寫提示，B1 會取消這次存檔並顯示訊息。
+在 SQL Server 寫一支客製 SP 檢查規則，再到 `SBO_SP_TransactionNotification` 的 `ADD YOUR CODE HERE` 段落用 `EXEC` 呼叫它。
+
+規則不通過就把 `@error` 設成非 0、`@error_message` 寫提示，B1 會取消這次存檔並顯示訊息。
 
 **卡控 SP 為什麼擋錯資料，或完全沒作用？**
 最常見的原因是 `@list_of_cols_val_tab_del` 拿錯了比對對象：它是主鍵值，業務夥伴是 CardCode、物料是 ItemCode、單據是 DocEntry。其次是沒檢查 `@transaction_type`，連刪除、取消都被擋。
