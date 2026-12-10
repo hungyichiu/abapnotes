@@ -25,6 +25,8 @@ pin: true
 - [[ai-without-outsourcing-thinking|用 AI 學 ABAP 但不外包思考：四個階段，三個轉折]]
 - [[program-handover-externalization|我怎麼不變成下一個離職同仁：接手沒文件的程式之後，我做的四層外部化]]
 - [[ai-era-abap-code-review|AI 幫你寫 ABAP 之後，Code Review 該看什麼？]]
+- [[claude-skills-github-marketplace|把 32 支 Claude skill 搬進 private GitHub repo：用 plugin marketplace 同步到每個裝置]]
+- [[claude-skills-github-marketplace-en|English：Moving 32 Claude skills into a private GitHub repo]]
 
 ### ABAP
 
