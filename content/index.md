@@ -30,6 +30,7 @@ pin: true
 
 ### ABAP
 
+- [[remote-enabled-fm-authority-check|遠端啟用的 Z 函數有沒有 AUTHORITY-CHECK？]]
 - [[smartforms-batch-printing|Smart Forms：採購單批次列印與 control_parameters]]
 - [[module-pool-1-basics|Module Pool 基礎：PBO／PAI 與對話框設計]]
 - [[module-pool-2-table-control|Module Pool 進階：Table Control 與動態篩選]]
