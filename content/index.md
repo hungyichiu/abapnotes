@@ -27,6 +27,8 @@ pin: true
 - [[ai-era-abap-code-review|AI 幫你寫 ABAP 之後，Code Review 該看什麼？]]
 - [[claude-skills-github-marketplace|把 32 支 Claude skill 搬進 private GitHub repo：用 plugin marketplace 同步到每個裝置]]
 - [[claude-skills-github-marketplace-en|English：Moving 32 Claude skills into a private GitHub repo]]
+- [[ai-wave-who-adapts|AI 浪潮下，誰是適者？從需求到程式可測，3 週變 2–3 天]]
+- [[ai-wave-who-adapts-en|English：Who survives the AI wave?]]
 
 ### ABAP
 
